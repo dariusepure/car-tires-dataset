@@ -1,0 +1,21 @@
+{
+  "brand": "kumho",
+  "brandName": "Kumho",
+  "country": "South Korea",
+  "tier": "Mid-Range",
+  "model": "Ecsta",
+  "season": "Summer",
+  "categories": [
+    "Passenger",
+    "Sport",
+    "SUV"
+  ],
+  "sizes": [
+    "205/55 R16",
+    "215/55 R17",
+    "225/45 R17",
+    "225/40 R18",
+    "245/40 R18",
+    "255/35 R19"
+  ]
+}

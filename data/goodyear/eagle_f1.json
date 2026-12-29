@@ -1,0 +1,20 @@
+{
+  "brand": "goodyear",
+  "brandName": "Goodyear",
+  "country": "United States",
+  "tier": "Premium",
+  "model": "Eagle F1",
+  "season": "Summer",
+  "categories": [
+    "Sport",
+    "SUV"
+  ],
+  "sizes": [
+    "225/45 R17",
+    "225/40 R18",
+    "245/40 R18",
+    "245/45 R18",
+    "255/35 R19",
+    "275/40 R20"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "brand": "sava",
+  "brandName": "Sava",
+  "country": "Slovenia",
+  "tier": "Budget / Mid-Range",
+  "model": "Adapto",
+  "season": "All-Season",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "165/70 R14",
+    "175/65 R14",
+    "185/65 R15",
+    "195/65 R15",
+    "205/55 R16",
+    "215/55 R17",
+    "225/45 R17"
+  ]
+}

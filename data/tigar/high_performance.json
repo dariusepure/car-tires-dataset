@@ -1,0 +1,18 @@
+{
+  "brand": "tigar",
+  "brandName": "Tigar",
+  "country": "Serbia",
+  "tier": "Budget",
+  "model": "High Performance",
+  "season": "Summer",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "195/65 R15",
+    "205/55 R16",
+    "205/60 R16",
+    "215/55 R17",
+    "225/45 R17"
+  ]
+}

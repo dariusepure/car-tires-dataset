@@ -1,0 +1,22 @@
+{
+  "brand": "michelin",
+  "brandName": "Michelin",
+  "country": "France",
+  "tier": "Premium",
+  "model": "Primacy",
+  "season": "Summer",
+  "categories": [
+    "Passenger",
+    "SUV"
+  ],
+  "sizes": [
+    "195/65 R15",
+    "205/55 R16",
+    "205/60 R16",
+    "215/55 R17",
+    "225/45 R17",
+    "225/50 R17",
+    "235/55 R18",
+    "235/50 R19"
+  ]
+}

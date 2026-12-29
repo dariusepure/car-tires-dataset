@@ -1,0 +1,18 @@
+{
+  "brand": "fulda",
+  "brandName": "Fulda",
+  "country": "Germany",
+  "tier": "Mid-Range",
+  "model": "EcoControl",
+  "season": "Summer",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "165/70 R14",
+    "175/65 R14",
+    "185/65 R15",
+    "195/65 R15",
+    "205/55 R16"
+  ]
+}

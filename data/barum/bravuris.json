@@ -1,0 +1,22 @@
+{
+  "brand": "barum",
+  "brandName": "Barum",
+  "country": "Czech Republic",
+  "tier": "Budget / Mid-Range",
+  "model": "Bravuris",
+  "season": "Summer",
+  "categories": [
+    "Passenger",
+    "SUV"
+  ],
+  "sizes": [
+    "175/65 R14",
+    "185/65 R15",
+    "195/65 R15",
+    "205/55 R16",
+    "215/65 R16",
+    "215/55 R17",
+    "225/45 R17",
+    "235/55 R18"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "brand": "bfgoodrich",
+  "brandName": "BFGoodrich",
+  "country": "United States",
+  "tier": "Mid-Range",
+  "model": "g-Grip All Season",
+  "season": "All-Season",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "175/65 R14",
+    "185/65 R15",
+    "195/65 R15",
+    "205/55 R16",
+    "215/55 R17",
+    "225/45 R17"
+  ]
+}

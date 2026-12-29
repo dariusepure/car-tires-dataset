@@ -1,0 +1,23 @@
+{
+  "brand": "hankook",
+  "brandName": "Hankook",
+  "country": "South Korea",
+  "tier": "Mid-Range",
+  "model": "Winter i*cept",
+  "season": "Winter",
+  "categories": [
+    "Passenger",
+    "SUV"
+  ],
+  "sizes": [
+    "175/65 R14",
+    "185/65 R15",
+    "195/65 R15",
+    "205/55 R16",
+    "215/55 R17",
+    "225/45 R17",
+    "225/40 R18",
+    "235/55 R18",
+    "255/50 R19"
+  ]
+}

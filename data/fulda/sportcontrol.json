@@ -1,0 +1,19 @@
+{
+  "brand": "fulda",
+  "brandName": "Fulda",
+  "country": "Germany",
+  "tier": "Mid-Range",
+  "model": "SportControl",
+  "season": "Summer",
+  "categories": [
+    "Passenger",
+    "Sport"
+  ],
+  "sizes": [
+    "205/55 R16",
+    "215/55 R17",
+    "225/45 R17",
+    "225/40 R18",
+    "245/40 R18"
+  ]
+}

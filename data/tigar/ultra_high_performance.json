@@ -1,0 +1,18 @@
+{
+  "brand": "tigar",
+  "brandName": "Tigar",
+  "country": "Serbia",
+  "tier": "Budget",
+  "model": "Ultra High Performance",
+  "season": "Summer",
+  "categories": [
+    "Sport",
+    "Passenger"
+  ],
+  "sizes": [
+    "225/45 R17",
+    "225/40 R18",
+    "245/40 R18",
+    "255/35 R19"
+  ]
+}

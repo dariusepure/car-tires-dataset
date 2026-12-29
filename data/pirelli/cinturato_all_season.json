@@ -1,0 +1,19 @@
+{
+  "brand": "pirelli",
+  "brandName": "Pirelli",
+  "country": "Italy",
+  "tier": "Premium",
+  "model": "Cinturato All Season",
+  "season": "All-Season",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "185/65 R15",
+    "195/65 R15",
+    "205/55 R16",
+    "215/55 R17",
+    "225/45 R17",
+    "225/40 R18"
+  ]
+}

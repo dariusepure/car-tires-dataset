@@ -1,0 +1,19 @@
+{
+  "brand": "pirelli",
+  "brandName": "Pirelli",
+  "country": "Italy",
+  "tier": "Premium",
+  "model": "Sottozero",
+  "season": "Winter",
+  "categories": [
+    "Passenger",
+    "Sport"
+  ],
+  "sizes": [
+    "225/45 R17",
+    "225/40 R18",
+    "245/40 R18",
+    "245/45 R18",
+    "255/35 R19"
+  ]
+}

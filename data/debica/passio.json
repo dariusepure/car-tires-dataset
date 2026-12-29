@@ -1,0 +1,17 @@
+{
+  "brand": "debica",
+  "brandName": "Debica",
+  "country": "Poland",
+  "tier": "Budget",
+  "model": "Passio",
+  "season": "Summer",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "155/70 R13",
+    "165/70 R14",
+    "175/65 R14",
+    "185/65 R15"
+  ]
+}

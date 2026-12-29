@@ -1,0 +1,18 @@
+{
+  "brand": "kormoran",
+  "brandName": "Kormoran",
+  "country": "Poland",
+  "tier": "Budget",
+  "model": "Road Performance",
+  "season": "Summer",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "185/65 R15",
+    "195/65 R15",
+    "205/55 R16",
+    "215/55 R17",
+    "225/45 R17"
+  ]
+}

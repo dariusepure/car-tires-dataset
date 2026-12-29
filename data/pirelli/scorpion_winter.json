@@ -1,0 +1,18 @@
+{
+  "brand": "pirelli",
+  "brandName": "Pirelli",
+  "country": "Italy",
+  "tier": "Premium",
+  "model": "Scorpion Winter",
+  "season": "Winter",
+  "categories": [
+    "SUV"
+  ],
+  "sizes": [
+    "215/65 R16",
+    "225/65 R17",
+    "235/55 R18",
+    "255/50 R19",
+    "275/40 R20"
+  ]
+}

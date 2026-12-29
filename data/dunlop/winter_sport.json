@@ -1,0 +1,21 @@
+{
+  "brand": "dunlop",
+  "brandName": "Dunlop",
+  "country": "United Kingdom",
+  "tier": "Premium",
+  "model": "Winter Sport",
+  "season": "Winter",
+  "categories": [
+    "Passenger",
+    "SUV"
+  ],
+  "sizes": [
+    "185/65 R15",
+    "195/65 R15",
+    "205/55 R16",
+    "215/55 R17",
+    "225/45 R17",
+    "225/40 R18",
+    "235/55 R18"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "brand": "nexen",
+  "brandName": "Nexen",
+  "country": "South Korea",
+  "tier": "Mid-Range",
+  "model": "N'Blue",
+  "season": "Summer",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "165/70 R14",
+    "175/65 R14",
+    "185/65 R15",
+    "195/65 R15",
+    "205/55 R16",
+    "215/55 R17"
+  ]
+}

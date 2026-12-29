@@ -1,0 +1,17 @@
+{
+  "brand": "kormoran",
+  "brandName": "Kormoran",
+  "country": "Poland",
+  "tier": "Budget",
+  "model": "Road",
+  "season": "Summer",
+  "categories": [
+    "Passenger"
+  ],
+  "sizes": [
+    "155/70 R13",
+    "165/70 R14",
+    "175/65 R14",
+    "185/65 R15"
+  ]
+}

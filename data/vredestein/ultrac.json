@@ -2,11 +2,22 @@
   "brand": "vredestein",
   "brandName": "Vredestein",
   "country": "Netherlands",
-  "tier": "Mid-Range",
+  "tier": "Premium / Mid-Range",
   "model": "Ultrac",
   "season": "Summer",
   "categories": [
-    "Passenger"
+    "Passenger",
+    "Sport",
+    "SUV"
   ],
-  "sizes": []
+  "sizes": [
+    "185/65 R15",
+    "195/65 R15",
+    "205/55 R16",
+    "215/55 R17",
+    "225/45 R17",
+    "225/40 R18",
+    "245/40 R18",
+    "255/35 R19"
+  ]
 }

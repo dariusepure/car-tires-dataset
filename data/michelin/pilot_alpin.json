@@ -1,0 +1,20 @@
+{
+  "brand": "michelin",
+  "brandName": "Michelin",
+  "country": "France",
+  "tier": "Premium",
+  "model": "Pilot Alpin",
+  "season": "Winter",
+  "categories": [
+    "Passenger",
+    "Sport",
+    "SUV"
+  ],
+  "sizes": [
+    "225/40 R18",
+    "235/55 R18",
+    "245/45 R18",
+    "255/50 R19",
+    "275/40 R20"
+  ]
+}
