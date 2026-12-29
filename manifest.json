@@ -1,0 +1,31 @@
+{
+  "name": "car-tires-dataset",
+  "version": "1.0.0",
+  "stats": {
+    "brands": 16,
+    "models": 73,
+    "standardSizes": 411
+  },
+  "layout": "data/<brand>/<model_slug>.json",
+  "logos": "logos/<brand>.png",
+  "index": "index.json",
+  "sizes": "sizes.json",
+  "brands": [
+    "bridgestone",
+    "continental",
+    "dunlop",
+    "falken",
+    "goodyear",
+    "hankook",
+    "kleber",
+    "kumho",
+    "michelin",
+    "nexen",
+    "nokian",
+    "pirelli",
+    "toyo",
+    "uniroyal",
+    "vredestein",
+    "yokohama"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "brand": "michelin",
+  "brandName": "Michelin",
+  "country": "France",
+  "tier": "Premium",
+  "model": "CrossClimate 2",
+  "season": "All-Season",
+  "categories": [
+    "Passenger",
+    "SUV"
+  ],
+  "sizes": []
+}
