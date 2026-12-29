@@ -1,73 +1,109 @@
 # Car Tires Dataset (`car-tires-dataset`)
 
-A structured dataset of automotive tire brands, product lines, standard tire sizes, and transparent brand logos — using the same architecture as `car-specs-dataset`.
+A structured dataset of automotive tire brands, grouped product lines, common European tire sizes, and transparent brand logos — using the same architecture as `car-specs-dataset`.
 
 ## Dataset Overview
 
-- **Brands:** 16
-- **Models:** 73
-- **Standard tire sizes:** 411
+- **Brands:** 28
+- **Models:** 118
+- **Size entries:** 3034
+- **Unique sizes:** 66
 
 ## Repository Structure
 
 ```text
 car-tires-dataset/
 ├── data/
-│   └── <brand>/                   # 16 tire brand folders
-│       └── <model_slug>.json      # One JSON per tire model
+│   └── <brand>/                   # 28 tire brand folders
+│       └── <model_slug>.json      # One JSON per tire model family (includes sizes)
 ├── logos/                         # Transparent brand logos (<brand>.png)
 ├── index.json                     # Fast lookup index: brand → [{ model, slug, path, season }]
 ├── manifest.json                  # Dataset summary stats & brand list
-├── sizes.json                     # Deduplicated standard European tire sizes
 └── README.md
 ```
 
-## Brands & Models (16 brands, 73 models)
+## Brands & Models (28 brands, 118 models)
+
+### Barum (`barum`) — Czech Republic (Budget / Mid-Range)
+Bravuris, Brillantis, Polaris, Quartaris
+
+### BFGoodrich (`bfgoodrich`) — United States (Mid-Range)
+Advantage, g-Force Winter, g-Grip All Season, All-Terrain
 
 ### Bridgestone (`bridgestone`) — Japan (Premium)
-Turanza 6, Potenza Sport, Turanza All Season 6, Blizzak LM005
+Turanza, Potenza, Blizzak, Weather Control
 
 ### Continental (`continental`) — Germany (Premium)
-PremiumContact 7, SportContact 7, EcoContact 6, AllSeasonContact 2, WinterContact TS 870, WinterContact TS 870 P
+EcoContact, PremiumContact, SportContact, WinterContact, AllSeasonContact
+
+### Debica (`debica`) — Poland (Budget)
+Passio, Presto, Frigo, Navigator
 
 ### Dunlop (`dunlop`) — United Kingdom (Premium)
-Sport Maxx RT 2, Sport BluResponse, Sport All Season, Winter Sport 5
+Sport BluResponse, Sport Maxx, Winter Sport, Sport All Season
 
 ### Falken (`falken`) — Japan (Mid-Range)
-Azenis FK520, Ziex ZE310 Ecorun, EuroAll Season AS210, Eurowinter HS02
+Sincera, Ziex, Azenis, Eurowinter, Euroall Season
+
+### Firestone (`firestone`) — United States (Mid-Range)
+Roadhawk, Winterhawk, Multiseason
+
+### Fulda (`fulda`) — Germany (Mid-Range)
+EcoControl, SportControl, Kristall Control, MultiControl
 
 ### Goodyear (`goodyear`) — United States (Premium)
-Eagle F1 Asymmetric 6, EfficientGrip Performance 2, Vector 4Seasons Gen-3, UltraGrip Performance 3
+EfficientGrip, Eagle F1, UltraGrip, Vector 4Seasons
 
 ### Hankook (`hankook`) — South Korea (Mid-Range)
-Ventus S1 evo3, Ventus Prime 4, iON evo, Kinergy 4S2, Winter i*cept RS3, Winter i*cept evo3
+Kinergy Eco, Ventus Prime, Ventus evo, Winter i*cept, Kinergy 4S
 
-### Kleber (`kleber`) — France (Budget)
-Dynaxer HP4, Quadraxer 3, Krisalp HP3
+### Kleber (`kleber`) — France (Mid-Range)
+Dynaxer, Krisalp, Quadraxer
+
+### Kormoran (`kormoran`) — Poland (Budget)
+Road, Road Performance, Snow, All Season
 
 ### Kumho (`kumho`) — South Korea (Mid-Range)
-Ecsta PS71, Ecowing ES31, Solus 4S HA32, WinterCraft WP52
+Ecowing, Ecsta, WinterCraft, Solus 4S
+
+### Laufenn (`laufenn`) — South Korea (Budget / Mid-Range)
+G FIT EQ, S FIT EQ, I FIT, G FIT 4S
+
+### Matador (`matador`) — Slovakia (Budget)
+Hectorra, Nordicca, All Weather Evo
 
 ### Michelin (`michelin`) — France (Premium)
-Primacy 4+, Pilot Sport 5, Pilot Sport 4S, e.Primacy, CrossClimate 2, Alpin 6, Pilot Alpin 5
+Energy Saver, Primacy, Pilot Sport, Alpin, Pilot Alpin, CrossClimate
 
-### Nexen (`nexen`) — South Korea (Budget)
-N'Fera Sport, N'Blue S, N'Blue 4Season 2, Winguard Snow G3
+### Nexen (`nexen`) — South Korea (Mid-Range)
+N'Blue, N'Fera, Winguard, N'Blue 4Season
 
 ### Nokian (`nokian`) — Finland (Mid-Range)
-Wetproof 1, Powerproof 1, Seasonproof 1, Snowproof 2, Snowproof P
+Wetproof, Powerproof, Snowproof, Seasonproof
 
 ### Pirelli (`pirelli`) — Italy (Premium)
-P Zero, Cinturato P7, Scorpion, Cinturato All Season SF 3, Cinturato Winter 2, P Zero Winter
+Cinturato, P Zero, Scorpion, Cinturato Winter, Sottozero, Scorpion Winter, Cinturato All Season, Scorpion All Season
+
+### Sailun (`sailun`) — China (Budget)
+Atrezzo, Ice Blazer, Atrezzo 4Seasons
+
+### Sava (`sava`) — Slovenia (Budget / Mid-Range)
+Perfecta, Intensa, Eskimo, Adapto
+
+### Semperit (`semperit`) — Austria (Mid-Range)
+Comfort-Life, Speed-Life, Master-Grip, Speed-Grip, AllSeason-Grip
+
+### Tigar (`tigar`) — Serbia (Budget)
+Touring, High Performance, Ultra High Performance, Winter, All Season
 
 ### Toyo (`toyo`) — Japan (Mid-Range)
-Proxes Sport 2, Proxes Comfort, Celsius AS2, Observe S944
+NanoEnergy, Proxes, Snowprox, Celsius
 
 ### Uniroyal (`uniroyal`) — Belgium (Mid-Range)
-RainSport 5, RainExpert 5, AllSeasonExpert 2, WinterExpert
+RainExpert, RainSport, WinterExpert, AllSeasonExpert
 
-### Vredestein (`vredestein`) — Netherlands (Mid-Range)
-Ultrac, Ultrac Vorti+, Quatrac, Wintrac
+### Vredestein (`vredestein`) — Netherlands (Premium / Mid-Range)
+Ultrac, Wintrac, Quatrac
 
-### Yokohama (`yokohama`) — Japan (Mid-Range)
-Advan Sport V107, BluEarth-Es ES32, BluEarth-4S AW21, BluEarth*Winter V906
+### Yokohama (`yokohama`) — Japan (Premium / Mid-Range)
+BluEarth, Advan, BluEarth*Winter, BluEarth-4S

@@ -369,6 +369,32 @@
       "season": "All-Season"
     }
   ],
+  "laufenn": [
+    {
+      "model": "G FIT EQ",
+      "slug": "g_fit_eq",
+      "path": "data/laufenn/g_fit_eq.json",
+      "season": "Summer"
+    },
+    {
+      "model": "S FIT EQ",
+      "slug": "s_fit_eq",
+      "path": "data/laufenn/s_fit_eq.json",
+      "season": "Summer"
+    },
+    {
+      "model": "I FIT",
+      "slug": "i_fit",
+      "path": "data/laufenn/i_fit.json",
+      "season": "Winter"
+    },
+    {
+      "model": "G FIT 4S",
+      "slug": "g_fit_4s",
+      "path": "data/laufenn/g_fit_4s.json",
+      "season": "All-Season"
+    }
+  ],
   "matador": [
     {
       "model": "Hectorra",
@@ -529,6 +555,26 @@
       "season": "All-Season"
     }
   ],
+  "sailun": [
+    {
+      "model": "Atrezzo",
+      "slug": "atrezzo",
+      "path": "data/sailun/atrezzo.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Ice Blazer",
+      "slug": "ice_blazer",
+      "path": "data/sailun/ice_blazer.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Atrezzo 4Seasons",
+      "slug": "atrezzo_4seasons",
+      "path": "data/sailun/atrezzo_4seasons.json",
+      "season": "All-Season"
+    }
+  ],
   "sava": [
     {
       "model": "Perfecta",
@@ -552,6 +598,38 @@
       "model": "Adapto",
       "slug": "adapto",
       "path": "data/sava/adapto.json",
+      "season": "All-Season"
+    }
+  ],
+  "semperit": [
+    {
+      "model": "Comfort-Life",
+      "slug": "comfort_life",
+      "path": "data/semperit/comfort_life.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Speed-Life",
+      "slug": "speed_life",
+      "path": "data/semperit/speed_life.json",
+      "season": "Summer"
+    },
+    {
+      "model": "Master-Grip",
+      "slug": "master_grip",
+      "path": "data/semperit/master_grip.json",
+      "season": "Winter"
+    },
+    {
+      "model": "Speed-Grip",
+      "slug": "speed_grip",
+      "path": "data/semperit/speed_grip.json",
+      "season": "Winter"
+    },
+    {
+      "model": "AllSeason-Grip",
+      "slug": "allseason_grip",
+      "path": "data/semperit/allseason_grip.json",
       "season": "All-Season"
     }
   ],
